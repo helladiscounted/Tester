@@ -1,0 +1,18 @@
+{
+  "name": "Resonance — Find Your Center",
+  "short_name": "Resonance",
+  "description": "Free breathing, Solfeggio frequencies, EMDR bilateral stimulation, and private mindful journaling.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3ecf8",
+  "theme_color": "#f3ecf8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
